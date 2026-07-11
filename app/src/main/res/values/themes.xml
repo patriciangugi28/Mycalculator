@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MyCalc" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/primary_warm</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/primary_container_warm</item>
+        <item name="colorSecondary">@color/secondary_warm</item>
+        <item name="colorTertiary">@color/tertiary_warm</item>
+        <item name="android:windowBackground">@color/background_warm</item>
+        <item name="colorSurface">@color/surface_warm</item>
+    </style>
+
+    <style name="Theme.MyCalc" parent="Base.Theme.MyCalc" />
+</resources>

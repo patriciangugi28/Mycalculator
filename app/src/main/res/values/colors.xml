@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Warm Color Palette -->
+    <color name="primary_warm">#E65100</color> <!-- Deep Orange 900 -->
+    <color name="primary_container_warm">#FFCCBC</color> <!-- Deep Orange 100 -->
+    <color name="secondary_warm">#F57C00</color> <!-- Orange 700 -->
+    <color name="tertiary_warm">#BF360C</color> <!-- Deep Orange 900 variant -->
+    <color name="background_warm">#FFF8E1</color> <!-- Amber 50 -->
+    <color name="surface_warm">#FFFDE7</color> <!-- Yellow 50 -->
+
+    <!-- Dark Mode Warm Colors -->
+    <color name="primary_warm_dark">#FFB74D</color> <!-- Orange 300 -->
+    <color name="primary_container_warm_dark">#E65100</color>
+    <color name="background_warm_dark">#212121</color>
+    <color name="surface_warm_dark">#3E2723</color>
+</resources>
